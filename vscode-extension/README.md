@@ -1,6 +1,6 @@
 # MCPflare - Zero-Trust MCP Security
 
-[**Documentation**](https://mcpflare.org/) | [**GitHub**](https://github.com/forgedapps/mcpflare) | [**VS Code Extension**](https://marketplace.visualstudio.com/items?itemName=forgedapps.mcpflare)
+[**Documentation**](https://github.com/ForgedApps/mcpflare/tree/main/docs-site/content/docs) | [**GitHub**](https://github.com/ForgedApps/mcpflare) | [**VS Code Extension**](https://marketplace.visualstudio.com/items?itemName=forgedapps.mcpflare)
 
 Secure your local MCP servers with zero-trust isolation while reducing context window token usage by up to **98%**. Protect against data exfiltration, credential theft, and more.
 
@@ -34,7 +34,7 @@ Code mode execution dramatically reduces context window usage. Process data in t
 
 ## Configuration
 
-MCPflare provides granular control for each MCP server. For detailed configuration options, please refer to the [official documentation](https://mcpflare.org/docs).
+MCPflare provides granular control for each MCP server. For detailed configuration options, please refer to the [official documentation](https://github.com/ForgedApps/mcpflare/blob/main/docs-site/content/docs/vscode-extension.mdx#configuration-options).
 
 ### 🌐 Network Access
 Control which hosts each MCP can access.
@@ -57,4 +57,4 @@ Easily toggle isolation on or off for any individual MCP server.
 - **Token Savings**: Real-time visualization of context window savings and performance metrics.
 
 ---
-[Documentation](https://mcpflare.org/) | [Report Issues](https://github.com/forgedapps/mcpflare/issues) | [Changelog](https://github.com/forgedapps/mcpflare/blob/main/CHANGELOG.md)
+[Documentation](https://github.com/ForgedApps/mcpflare#readme) | [Report Issues](https://github.com/forgedapps/mcpflare/issues) | [Changelog](https://github.com/forgedapps/mcpflare/blob/main/CHANGELOG.md)
