@@ -70,7 +70,7 @@ MCPflare implements defense-in-depth security:
 4. **Binding-Based Access** - Explicit, scoped permissions
 5. **Disposable Environments** - No state persistence between executions
 
-For a detailed security analysis, see the [Security Analysis](https://mcpflare.org/docs/security) documentation.
+For a detailed security analysis, see the [Security Analysis](https://github.com/ForgedApps/mcpflare/blob/main/docs-site/content/docs/security.mdx) documentation.
 
 ## Security Updates
 
